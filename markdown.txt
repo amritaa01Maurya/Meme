@@ -1,0 +1,9 @@
+
+api call ki hai 
+phir usme se meme data use kiya hai
+
+search  ke liye ui search.jsx main banaya hai 
+then memecard banaya jo meme se fetch data ko use krke ui banaya jisme meme name, img aur caption id hai
+
+then maine meme.jsx main API se data fetch kiya hai,
+ isme jo search bar main text hota hai use, usko search state main store krke filtering ki hai.
